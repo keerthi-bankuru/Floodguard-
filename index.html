@@ -1,4 +1,33 @@
-DEMO MODE: sensor readings, SMS, doctors and drone tracking are simulated. Weather is live (Open-Meteo).
- FloodGuard ☰
-HomeLive MonitoringFlood Alerts Water QualityEmergency ServicesHealth Support About UsLogin
-FloodGuard – Smart Flood & Health Emergency Management System. Emergency: 112 · NDRF 011-24363260 · Ambulance 108 · Disaster Helpline 1070
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FloodGuard – Smart Flood & Health Emergency Management System</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="demo-bar">DEMO MODE: sensor readings, SMS, doctors and drone tracking are simulated. Weather is live (Open-Meteo).</div>
+<header class="nav">
+  <a href="#home" class="logo" aria-label="FloodGuard home">
+    <svg width="34" height="34" viewBox="0 0 40 40"><path d="M20 3 6 9v10c0 9 6 15 14 18 8-3 14-9 14-18V9z" fill="#0b2545"/><path d="M10 22c3-3 5 3 8 0s5 3 8 0 4 2 4 2v2c-3 7-8 9-10 10-4-2-10-5-10-14z" fill="#ff6b1a"/></svg>
+    <span>Flood<b>Guard</b></span>
+  </a>
+  <button id="burger" aria-label="Menu">☰</button>
+  <nav id="menu">
+    <a href="#home">Home</a><a href="#monitor">Live Monitoring</a><a href="#alerts">Flood Alerts</a>
+    <a href="#water">Water Quality</a><a href="#emergency">Emergency Services</a><a href="#health">Health Support</a>
+    <a href="#about">About Us</a><a href="#login" id="loginLink" class="btn-login">Login</a>
+  </nav>
+</header>
+<main id="app"></main>
+<footer>
+  <p><b>FloodGuard</b> – Smart Flood & Health Emergency Management System. Emergency: <b>112</b> · NDRF <b>011-24363260</b> · Ambulance <b>108</b> · Disaster Helpline <b>1070</b></p>
+</footer>
+<div id="toast" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
